@@ -11,22 +11,9 @@ I'm Ahmed. I build for the web, and I'm just as interested in how it gets attack
 
 ### Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ixl55/Login-Attack-Detection-System"><img src="assets/login-attack-detection.svg" width="100%" alt="Five failed logins within five minutes raise a brute force alert" /></a>
-      <h4><a href="https://github.com/ixl55/Login-Attack-Detection-System">Login Attack Detection System</a></h4>
-      <p>Watches login attempts as they arrive and raises alerts for brute force, password spraying and impossible travel, with a live dashboard.</p>
-      <p><sub>Python, FastAPI, TypeScript</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ixl55/Phishing-URL-Detector"><img src="assets/phishing-url-detector.svg" width="100%" alt="paypa1-login.tk with the digit 1 and the .tk ending marked as warning signs" /></a>
-      <h4><a href="https://github.com/ixl55/Phishing-URL-Detector">Phishing URL Detector</a></h4>
-      <p>Scores a suspicious link from 0 to 100 and explains every red flag, in Arabic and English. The analysis runs fully offline.</p>
-      <p><sub>Python, FastAPI, React, TypeScript</sub></p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ixl55/Login-Attack-Detection-System"><img src="assets/login-attack-detection.svg" width="414" alt="Login Attack Detection System. Watches login attempts as they arrive and raises alerts for brute force, password spraying and impossible travel, with a live dashboard. Python, FastAPI, TypeScript." /></a>&emsp;<a href="https://github.com/ixl55/Phishing-URL-Detector"><img src="assets/phishing-url-detector.svg" width="414" alt="Phishing URL Detector. Scores a suspicious link from 0 to 100 and explains every red flag, in Arabic and English. The analysis runs fully offline. Python, FastAPI, React, TypeScript." /></a>
+</p>
 
 ### Tools
 
