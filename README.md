@@ -2,13 +2,6 @@
   <img src="assets/banner.svg" width="100%" alt="Ahmed. Just a cybersecurity geek.. Oh yes, there will be blood." />
 </p>
 
-I'm Ahmed. I build for the web, and I'm just as interested in how it gets attacked and how to defend it.
-
-- **Web penetration testing:** finding the holes in web apps
-- **CTF challenges:** labs and boxes, from first scan to root
-- **Defense and monitoring:** spotting attacks while they happen
-- **Networks and systems:** Linux, and what runs on top of it
-
 ### Projects
 
 <p align="center">
